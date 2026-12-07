@@ -1,0 +1,71 @@
+[
+  {
+    "issue": {
+      "fingerprint": "57efed0259ebf602fba4325edf426b4f74efb44330917818284a70c62305adb9",
+      "source": "billing-worker",
+      "exception_type": "builtins.ValueError",
+      "file": "demo/app.py",
+      "line": 12,
+      "count": 1,
+      "last_seen_at": "2026-01-15T10:00:04.000000Z"
+    },
+    "events": [
+      {
+        "id": 5,
+        "received_at": "2026-01-15T10:00:04.000000Z",
+        "message": "Некорректный заказ №42",
+        "traceback": "Traceback (most recent call last):\n  File \"demo/app.py\", line 12, in process_order\n    raise ValueError(message)\nValueError: Некорректный заказ №42\n"
+      }
+    ]
+  },
+  {
+    "issue": {
+      "fingerprint": "48b0348db49860937e17418952afb13afc53f5eda79483518b85c1d949368e59",
+      "source": "orders-api",
+      "exception_type": "builtins.ValueError",
+      "file": "demo/app.py",
+      "line": 18,
+      "count": 1,
+      "last_seen_at": "2026-01-15T10:00:03.000000Z"
+    },
+    "events": [
+      {
+        "id": 4,
+        "received_at": "2026-01-15T10:00:03.000000Z",
+        "message": "Нет позиции в заказе",
+        "traceback": "Traceback (most recent call last):\n  File \"demo/app.py\", line 18, in process_order\n    raise ValueError(message)\nValueError: Нет позиции в заказе\n"
+      }
+    ]
+  },
+  {
+    "issue": {
+      "fingerprint": "f4a83d05a2ed8aa8b486ea4128e7eb9419167adc5b75b66c4246f53c4f8eb7ff",
+      "source": "orders-api",
+      "exception_type": "builtins.ValueError",
+      "file": "demo/app.py",
+      "line": 12,
+      "count": 3,
+      "last_seen_at": "2026-01-15T10:00:02.000000Z"
+    },
+    "events": [
+      {
+        "id": 3,
+        "received_at": "2026-01-15T10:00:02.000000Z",
+        "message": "Некорректный заказ №44",
+        "traceback": "Traceback (most recent call last):\n  File \"demo/app.py\", line 12, in process_order\n    raise ValueError(message)\nValueError: Некорректный заказ №44\n"
+      },
+      {
+        "id": 2,
+        "received_at": "2026-01-15T10:00:01.000000Z",
+        "message": "Некорректный заказ №43",
+        "traceback": "Traceback (most recent call last):\n  File \"demo/app.py\", line 12, in process_order\n    raise ValueError(message)\nValueError: Некорректный заказ №43\n"
+      },
+      {
+        "id": 1,
+        "received_at": "2026-01-15T10:00:00.000000Z",
+        "message": "Некорректный заказ №42",
+        "traceback": "Traceback (most recent call last):\n  File \"demo/app.py\", line 12, in process_order\n    raise ValueError(message)\nValueError: Некорректный заказ №42\n"
+      }
+    ]
+  }
+]

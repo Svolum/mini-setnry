@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "fingerprint": "57efed0259ebf602fba4325edf426b4f74efb44330917818284a70c62305adb9",
+      "source": "billing-worker",
+      "exception_type": "builtins.ValueError",
+      "file": "demo/app.py",
+      "line": 12,
+      "count": 1,
+      "last_seen_at": "2026-01-15T10:00:04.000000Z"
+    },
+    {
+      "fingerprint": "48b0348db49860937e17418952afb13afc53f5eda79483518b85c1d949368e59",
+      "source": "orders-api",
+      "exception_type": "builtins.ValueError",
+      "file": "demo/app.py",
+      "line": 18,
+      "count": 1,
+      "last_seen_at": "2026-01-15T10:00:03.000000Z"
+    },
+    {
+      "fingerprint": "f4a83d05a2ed8aa8b486ea4128e7eb9419167adc5b75b66c4246f53c4f8eb7ff",
+      "source": "orders-api",
+      "exception_type": "builtins.ValueError",
+      "file": "demo/app.py",
+      "line": 12,
+      "count": 3,
+      "last_seen_at": "2026-01-15T10:00:02.000000Z"
+    }
+  ]
+}

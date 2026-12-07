@@ -1,0 +1,9 @@
+{
+  "source": "orders-api",
+  "exception_type": "builtins.ValueError",
+  "message": "Некорректный заказ №42",
+  "file": "demo/app.py",
+  "line": 12,
+  "traceback": "Traceback (most recent call last):\n  File \"demo/app.py\", line 12, in process_order\n    raise ValueError(message)\nValueError: Некорректный заказ №42\n"
+}
+
